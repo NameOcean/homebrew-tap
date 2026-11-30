@@ -5,12 +5,12 @@
 class Nameocean < Formula
   desc "NameOcean CLI for app servers, domains, DNS, SSL and MCP setup"
   homepage "https://nameocean.net/developers/cli/"
-  version "0.18.0"
+  version "0.20.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/NameOcean/nameocean-cli-releases/releases/download/v0.18.0/nameocean_0.18.0_darwin_amd64.tar.gz"
-      sha256 "7cc9cd7e91076c616f897888a8d996a8ba386dcdc6d9f2cb90a9a15e809d096b"
+      url "https://github.com/NameOcean/nameocean-cli-releases/releases/download/v0.20.0/nameocean_0.20.0_darwin_amd64.tar.gz"
+      sha256 "dd48728fec3d079667667a25c8e429826e6933b9aaedcf3b44148f297056bd48"
 
       define_method(:install) do
         bin.install "nameocean"
@@ -18,8 +18,8 @@ class Nameocean < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/NameOcean/nameocean-cli-releases/releases/download/v0.18.0/nameocean_0.18.0_darwin_arm64.tar.gz"
-      sha256 "7c9d281b057b83f20d59f514be94e7e56e66d89db9b324ea6e55556c9130b38a"
+      url "https://github.com/NameOcean/nameocean-cli-releases/releases/download/v0.20.0/nameocean_0.20.0_darwin_arm64.tar.gz"
+      sha256 "f80919f3072222d3dd314793f0465f56b3cefd26a0d7cb3c3a7ad91e772d9ad0"
 
       define_method(:install) do
         bin.install "nameocean"
@@ -30,16 +30,16 @@ class Nameocean < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/NameOcean/nameocean-cli-releases/releases/download/v0.18.0/nameocean_0.18.0_linux_amd64.tar.gz"
-      sha256 "b2d45ee883030e15d4b86af8bf9cace1d317ceb0dbbc80a65d4a3871f0c7064d"
+      url "https://github.com/NameOcean/nameocean-cli-releases/releases/download/v0.20.0/nameocean_0.20.0_linux_amd64.tar.gz"
+      sha256 "7d0d176df59884d44ffee6bfadcd7db88ed44ee1249c9394bbb1adc6e3f3d040"
       define_method(:install) do
         bin.install "nameocean"
         generate_completions_from_executable(bin/"nameocean", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/NameOcean/nameocean-cli-releases/releases/download/v0.18.0/nameocean_0.18.0_linux_arm64.tar.gz"
-      sha256 "6035edc8da141cc966e8068805c44568a434eaddc80ea1134fee24951beb826a"
+      url "https://github.com/NameOcean/nameocean-cli-releases/releases/download/v0.20.0/nameocean_0.20.0_linux_arm64.tar.gz"
+      sha256 "c585ac652f9490d1f1010eb39f4e5b6c376ccf28db90284ebe7bc81f40a7d5e1"
       define_method(:install) do
         bin.install "nameocean"
         generate_completions_from_executable(bin/"nameocean", "completion")
