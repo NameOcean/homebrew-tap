@@ -2,6 +2,7 @@
 
 ```bash
 brew install nameocean/tap/nameocean   # NameOcean CLI
+brew trust --formula nameocean/tap/nameokv   # Homebrew 7 asks once per formula
 brew install nameocean/tap/nameokv     # NameoKV, Redis-protocol key-value server
 brew services start nameocean/tap/nameokv
 ```
