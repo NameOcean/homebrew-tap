@@ -11,23 +11,23 @@ class Nameokv < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/NameOcean/nameokv/releases/download/v0.2.0/nameokv-0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "d4dafe3442d79446c716ddcdf7fdf1604851175a568aadb15e171d1fde96f3e0"
+      url "https://github.com/NameOcean/nameokv/releases/download/v0.3.0/nameokv-0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "9b7cea2ee4459f2f1cbf1ed374f75ee3a06df57fc6fd6d392de7d9b9eb0d2b4a"
     end
     on_intel do
-      url "https://github.com/NameOcean/nameokv/releases/download/v0.2.0/nameokv-0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "d54742bde558612095b5090420f11139879777ead2c52bf754ad2206f2635db7"
+      url "https://github.com/NameOcean/nameokv/releases/download/v0.3.0/nameokv-0.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "670fa593cea639c88573876d7bff682bf15c16ec1472b47557870b10ff322c16"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/NameOcean/nameokv/releases/download/v0.2.0/nameokv-0.2.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "b817ae8d578d9b72209e3dcccbd5443b674b0a7d4b82f6d46720c2dda1a60d79"
+      url "https://github.com/NameOcean/nameokv/releases/download/v0.3.0/nameokv-0.3.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "dab91950ce40525c4a2e8d070f6ac98c001f4a4ed7139563dc963255ddb19659"
     end
     on_intel do
-      url "https://github.com/NameOcean/nameokv/releases/download/v0.2.0/nameokv-0.2.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "08cef4bc2c5bfe236e4aec9f52677e97eb2789a912558a6207e4139132868ab1"
+      url "https://github.com/NameOcean/nameokv/releases/download/v0.3.0/nameokv-0.3.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "e01a3e42b34070664130f4c15cb4d282ea1fcc84ce06df22e8700f405856e16e"
     end
   end
 
